@@ -1,0 +1,3 @@
+resolution: 300
+flood_threshold: 30
+cost_per_unit: 1000
